@@ -1,0 +1,14 @@
+narrativeiq_env/
+venv/
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.faiss
+data/raw_stories/
+data/processed/
+.vscode/
+.idea/
+*.zip
+node_modules/
+frontend/
